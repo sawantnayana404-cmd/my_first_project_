@@ -1,0 +1,8 @@
+My Student Project
+
+Name:ASHWINI
+Class:BSC
+Course: Computer Software Fundamentals
+
+This is my first project using GitHub.
+
