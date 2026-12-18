@@ -1,8 +1,9 @@
 My Student Project
 
 Name:Nayana
-Class:BSC
+Class:Bsc
 Course: Computer Software Fundamentals
 
 This is my first project using GitHub.
 This project is created to understand version control
+I 
