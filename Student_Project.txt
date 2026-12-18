@@ -1,6 +1,6 @@
 My Student Project
 
-Name:ASHWINI
+Name:Nayana
 Class:BSC
 Course: Computer Software Fundamentals
 
